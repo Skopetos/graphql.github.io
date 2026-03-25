@@ -1,6 +1,6 @@
 # 🧠 Zone01 Profile (GraphQL + SVG Dashboard)
 
-### 🔗 [Live Demo → https://skopetos.github.io/](https://skopetos.github.io/)
+
 
 A personal profile dashboard for the **Zone01 Athens** platform — built entirely with **vanilla JavaScript**, **GraphQL**, and **SVG graphics**.
 
